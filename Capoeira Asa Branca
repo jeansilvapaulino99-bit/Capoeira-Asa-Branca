@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grupo de Capoeira</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f5f5;
+      color: #222;
+      line-height: 1.6;
+    }
+    header {
+      background: #111;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 10px;
+      font-size: 2.5rem;
+    }
+    nav {
+      background: #222;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px 0;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 0 20px;
+      background: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    section h2 {
+      border-left: 6px solid #111;
+      padding-left: 10px;
+      margin-top: 30px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      margin-bottom: 30px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }.animacao-capoeira {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.animacao-capoeira img {
+  width: 200px;
+  height: 200px;
+  image-rendering: pixelated;
+  margin: 15px 0;
+  border: 2px solid #111;
+  background: #eee;
+}
+
+.controles button {
+  margin: 5px;
+  padding: 8px 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+  </style>
+</head>
+<body>  <header>
+    <h1>Grupo de Capoeira</h1>
+    <p>Educação, cultura e resistência</p>
+  </header>  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#historia">História</a>
+    <a href="#educacional">Conteúdo Educacional</a>
+    <a href="#aulas">Aulas</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#contato">Contato</a>
+  </nav>  <section id="sobre">
+    <h2>Sobre o Grupo</h2>
+    <p>
+      Nosso grupo de capoeira tem como objetivo preservar e difundir a capoeira
+      como manifestação cultural, esportiva e educacional. Trabalhamos valores
+      como respeito, disciplina, cooperação e identidade cultural.
+    </p>
+  </section>  <section id="historia">
+    <h2>História da Capoeira</h2>
+    <p>
+      A capoeira surgiu no Brasil a partir da resistência dos povos africanos
+      escravizados. Mistura luta, dança, música e expressão corporal, sendo hoje
+      reconhecida como Patrimônio Cultural da Humanidade.
+    </p>
+  </section>  <section id="educacional">
+    <h2>Conteúdo Educacional</h2>
+    <p>Aprenda os fundamentos da capoeira de forma visual e interativa.</p><div class="animacao-capoeira">
+  <h3 id="movimento-titulo">Ginga</h3>
+  <img id="sprite" src="https://via.placeholder.com/200x200?text=Ginga+1" alt="Animação de capoeira">
+  <p id="movimento-texto">
+    A ginga é o movimento base da capoeira. Ela mantém o capoeirista em constante movimento,
+    ajudando na defesa, no ataque e no ritmo do jogo.
+  </p>
+  <div class="controles">
+    <button onclick="playAnimacao()">▶ Play</button>
+    <button onclick="pauseAnimacao()">⏸ Pause</button>
+    <button onclick="proximoMovimento()">⏭ Próximo movimento</button>
+  </div>
+</div>
+
+  </section>  <section id="aulas">
+    <h2>Aulas e Projetos</h2>
+    <p>
+      Oferecemos aulas para crianças, jovens e adultos, com foco no
+      desenvolvimento físico, cultural e social. Também atuamos em projetos
+      comunitários e educacionais.
+    </p>
+  </section>  <section id="galeria">
+    <h2>Galeria de Fotos</h2>
+    <p>Momentos das nossas rodas, treinos e eventos culturais.</p>
+    <div class="galeria">
+      <img src="https://via.placeholder.com/300x200?text=Roda+de+Capoeira" alt="Roda de capoeira">
+      <img src="https://via.placeholder.com/300x200?text=Treino" alt="Treino de capoeira">
+      <img src="https://via.placeholder.com/300x200?text=Batizado" alt="Batizado de capoeira">
+      <img src="https://via.placeholder.com/300x200?text=Berimbau" alt="Berimbau">
+      <img src="https://via.placeholder.com/300x200?text=Capoeira+Infantil" alt="Capoeira infantil">
+      <img src="https://via.placeholder.com/300x200?text=Evento+Cultural" alt="Evento cultural">
+    </div>
+  </section>  <section id="contato">
+    <h2>Contato</h2>
+    <p>
+      📍 Cidade / Bairro<br />
+      📞 Telefone / WhatsApp<br />
+      📧 Email<br />
+      📷 Instagram / Facebook
+    </p>
+  </section>  <footer>
+    <p>© 2026 – Grupo de Capoeira | Cultura e Educação</p>
+  </footer><script>
+  const movimentos = [
+    {
+      nome: 'Ginga',
+      texto: 'A ginga é o movimento base da capoeira. Ela mantém o capoeirista em constante movimento, ajudando na defesa, no ataque e no ritmo do jogo.',
+      frames: [
+        'https://via.placeholder.com/200x200?text=Ginga+1',
+        'https://via.placeholder.com/200x200?text=Ginga+2',
+        'https://via.placeholder.com/200x200?text=Ginga+3'
+      ]
+    },
+    {
+      nome: 'Armada',
+      texto: 'A armada é um golpe giratório realizado com a perna, utilizando a rotação do corpo para gerar força e fluidez.',
+      frames: [
+        'https://via.placeholder.com/200x200?text=Armada+1',
+        'https://via.placeholder.com/200x200?text=Armada+2',
+        'https://via.placeholder.com/200x200?text=Armada+3'
+      ]
+    }
+  ];
+
+  let movimentoAtual = 0;
+  let frameAtual = 0;
+  let intervalo = null;
+
+  const sprite = document.getElementById('sprite');
+  const titulo = document.getElementById('movimento-titulo');
+  const texto = document.getElementById('movimento-texto');
+
+  function atualizarMovimento() {
+    const mov = movimentos[movimentoAtual];
+    titulo.textContent = mov.nome;
+    texto.textContent = mov.texto;
+    frameAtual = 0;
+    sprite.src = mov.frames[frameAtual];
+  }
+
+  function playAnimacao() {
+    if (intervalo) return;
+    intervalo = setInterval(() => {
+      const frames = movimentos[movimentoAtual].frames;
+      frameAtual = (frameAtual + 1) % frames.length;
+      sprite.src = frames[frameAtual];
+    }, 400);
+  }
+
+  function pauseAnimacao() {
+    clearInterval(intervalo);
+    intervalo = null;
+  }
+
+  function proximoMovimento() {
+    pauseAnimacao();
+    movimentoAtual = (movimentoAtual + 1) % movimentos.length;
+    atualizarMovimento();
+  }
+</script></body>
+</html>
